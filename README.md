@@ -1,4 +1,6 @@
-# Hexagonal Charts
+# Hexagonal Python Reference (`Hexagonal Charts`)
+
+> **Companion framework:** This repository is the standalone, zero-framework worked example of multi-domain hexagonal architecture in Python. For the full 12-package composable ports-and-adapters library (`aequum-core`, `aequum-di`, `aequum-fastapi`, `aequum-sqlalchemy`, `aequum-resilience`, etc.), see **[`lyncar98/aequum`](https://github.com/lyncar98/aequum)**.
 
 A small, runnable reference implementation of a **hexagonal (ports &
 adapters) architecture at multi-domain scale**: two independent domains,
